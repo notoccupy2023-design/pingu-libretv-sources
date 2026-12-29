@@ -1,0 +1,18 @@
+{
+  "lastSuccessfulSync": "2026-12-29T01:53:35+00:00",
+  "vod": 66,
+  "live": 10,
+  "upstreams": [
+    {
+      "id": "rss1126",
+      "vod": 39,
+      "live": 8
+    },
+    {
+      "id": "wdxwang",
+      "vod": 40,
+      "live": 1
+    }
+  ],
+  "note": "仅校验配置格式与去重，未测试媒体播放或版权授权。"
+}
