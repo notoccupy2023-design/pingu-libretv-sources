@@ -35,7 +35,7 @@
       "provenance": "手动提供的公开 API；原始发布方未独立核实",
       "checkedAt": "2026-12-29",
       "verification": "列表、搜索及播放地址字段正常；未验证实际播放或分辨率",
-      "enabled": false
+      "enabled": true
     },
     {
       "name": "巨量资源",
@@ -43,7 +43,7 @@
       "provenance": "手动提供的公开 API；原始发布方未独立核实",
       "checkedAt": "2026-12-29",
       "verification": "列表、搜索及播放地址字段正常；未验证实际播放或分辨率",
-      "enabled": false
+      "enabled": true
     },
     {
       "name": "新4K采集",
@@ -51,7 +51,7 @@
       "provenance": "手动提供的公开 API；原始发布方未独立核实",
       "checkedAt": "2026-12-29",
       "verification": "列表及片库内标题搜索正常；未验证实际播放或分辨率",
-      "enabled": false
+      "enabled": true
     }
   ]
 }
