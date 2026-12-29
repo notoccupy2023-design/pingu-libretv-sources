@@ -1,0 +1,29 @@
+name: Refresh public source metadata
+on:
+  schedule:
+    - cron: '42 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: refresh-public-sources
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch and validate public JSON
+        run: python3 sync_sources.py
+      - name: Commit updated metadata
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- libretv-sources.json status.json
+          if git diff --staged --quiet; then
+            echo "No changes"
+          else
+            git commit -m "Refresh public source metadata"
+            git push
+          fi
