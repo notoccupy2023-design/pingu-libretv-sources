@@ -331,6 +331,11 @@
       "name": "🍀┃天堂┃资源",
       "url": "https://api.dyttcj.com/api.php/provide/vod",
       "isAdult": false
+    },
+    {
+      "name": "喵派对",
+      "url": "https://api2-4k-movie.miaoparty.com/api.php/provide/vod",
+      "isAdult": false
     }
   ],
   "liveSources": [
