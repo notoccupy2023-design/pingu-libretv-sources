@@ -27,7 +27,7 @@ https://cdn.jsdelivr.net/gh/notoccupy2023-design/pingu-libretv-sources@main/libr
 
 ## 手动录入来源（2026-12-29）
 
-以下接口单独列入 `upstreams.json` 的 `manualVodSources`，暂作为来源记录；独立发布需将 `enabled` 设为 `true`，届时即使上游清单删除同一地址也会保留，重复接口按地址合并。原始发布方未独立核实，不将其标注为已授权片源。
+以下接口单独列入 `upstreams.json` 的 `manualVodSources`，已按确认启用，即使上游清单删除同一地址也会保留，重复接口按地址合并。原始发布方未独立核实，不将其标注为已授权片源。
 
 | 名称 | 原始 API 地址 | 本次验证 |
 | --- | --- | --- |
