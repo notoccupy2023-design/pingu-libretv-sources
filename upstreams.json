@@ -1,0 +1,31 @@
+{
+  "upstreams": [
+    {
+      "id": "rss1126",
+      "enabled": true,
+      "format": "libretv",
+      "repository": "rss1126/libretv-sources",
+      "path": "libretv-sources.json"
+    },
+    {
+      "id": "wdxwang",
+      "enabled": true,
+      "format": "tvbox",
+      "repository": "WDXwang/maccms-source-checker",
+      "path": "output/tvbox.json"
+    },
+    {
+      "id": "hebijunge-cms",
+      "enabled": false,
+      "format": "tvbox",
+      "repository": "hebijunge/tvbox-config",
+      "path": "dist/cms/cms-json.json"
+    }
+  ],
+  "manualLiveSources": [
+    {
+      "name": "IPTV-org 全球直播",
+      "url": "https://iptv-org.github.io/iptv/index.m3u"
+    }
+  ]
+}
