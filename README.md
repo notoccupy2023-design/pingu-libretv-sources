@@ -24,6 +24,19 @@ https://cdn.jsdelivr.net/gh/notoccupy2023-design/pingu-libretv-sources@main/libr
 - `sync_sources.py`：只拉取配置 JSON，验证格式、过滤疑似带凭据或非公网链接，合并去重。不请求影视或音乐文件，也不执行第三方脚本。
 - GitHub Actions：计划每天北京时间 10:42 更新（实际启动时间可能延迟）；也可手动触发。任一上游拉取或校验失败时，保留上次成功版本。
 
+
+## 手动录入来源（2026-12-29）
+
+以下接口单独列入 `upstreams.json` 的 `manualVodSources`，即使上游清单删除同一地址也会保留；重复接口按地址合并。原始发布方未独立核实，不将其标注为已授权片源。
+
+| 名称 | 原始 API 地址 | 本次验证 |
+| --- | --- | --- |
+| 喵派对 | `https://api2-4k-movie.miaoparty.com/api.php/provide/vod` | 目录、搜索、播放地址字段正常 |
+| 巨量资源 | `https://api.juliang.live/api/provide/vod` | 目录、搜索、播放地址字段正常 |
+| 新4K采集 | `http://cmsyun2.qijiyun.vip/api.php/provide/vod` | 目录、片库内标题搜索正常（片库较小） |
+
+验证仅涉及公开 API 返回的元数据，不代表实际播放成功或达到 4K。
+
 ## 上游
 
 - [rss1126/libretv-sources](https://github.com/rss1126/libretv-sources)
