@@ -106,6 +106,12 @@ def build(registry, fixture_dir=None):
             vod.setdefault(source["url"], source)
         for source in l:
             live.setdefault(source["url"], source)
+    # Manual entries remain available even when an upstream removes them.
+    for raw in registry.get("manualVodSources", []):
+        source = canonical(raw)
+        if not source:
+            raise ValueError("Invalid manual VOD URL")
+        vod[source["url"]] = source
     for raw in registry.get("manualLiveSources", []):
         source = canonical(raw, live=True)
         if not source:
@@ -117,7 +123,7 @@ def build(registry, fixture_dir=None):
     if len(vod) > MAX_VOD or len(live) > MAX_LIVE:
         raise ValueError(f"LibreTV limits exceeded ({len(vod)} VOD / {len(live)} live); curate the registry before publishing")
     payload = {"name": "PinGu 公开源配置", "version": 2, "sources": list(vod.values()), "liveSources": list(live.values())}
-    status = {"lastSuccessfulSync": datetime.now(timezone.utc).isoformat(timespec="seconds"), "vod": len(vod), "live": len(live), "upstreams": log, "note": "仅校验配置格式与去重，未测试媒体播放或版权授权。"}
+    status = {"lastSuccessfulSync": datetime.now(timezone.utc).isoformat(timespec="seconds"), "vod": len(vod), "live": len(live), "upstreams": log, "manualVod": len(registry.get("manualVodSources", [])), "note": "仅校验配置格式与去重，未测试媒体播放或版权授权。"}
     return payload, status
 
 def write_json(path, obj):
