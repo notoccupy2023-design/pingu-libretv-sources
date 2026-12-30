@@ -198,28 +198,48 @@
       "isAdult": false
     },
     {
-      "name": "非凡采集",
-      "url": "https://cj.ffzyapi.com/api.php/provide/vod",
+      "name": "巨量资源",
+      "url": "https://api.juliang.live/api/provide/vod",
       "isAdult": false
     },
     {
-      "name": "金鹰采集",
-      "url": "https://jyzyapi.com/api.php/provide/vod",
+      "name": "暴风资源",
+      "url": "https://bfzyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "速播采集",
+      "name": "量子资源",
+      "url": "https://cj.lziapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "金鹰资源",
+      "url": "http://jyzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "素博资源",
       "url": "https://subocaiji.com/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "天堂采集",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod",
+      "name": "非凡资源",
+      "url": "https://cj.ffzyapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
-      "name": "暴風采集",
-      "url": "https://bfzyapi.com/api.php/provide/vod",
+      "name": "如意资源",
+      "url": "https://cj.rycjapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "电影天堂资源",
+      "url": "https://caiji.dyttzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "U酷资源",
+      "url": "https://api.ukuapi.com/api.php/provide/vod",
       "isAdult": false
     },
     {
@@ -235,26 +255,6 @@
     {
       "name": "新4K采集",
       "url": "http://cmsyun2.qijiyun.vip/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "量子",
-      "url": "https://cj.lziapi.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "影视 | 非凡[直连]",
-      "url": "http://ffzy.tv/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "️天堂┃采集",
-      "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
-      "isAdult": false
-    },
-    {
-      "name": "新浪资源(切)",
-      "url": "http://api.xinlangapi.com/xinlangapi.php/provide/vod",
       "isAdult": false
     },
     {
@@ -308,6 +308,11 @@
       "isAdult": false
     },
     {
+      "name": "DD┃资源",
+      "url": "https://dd.jzcbed.xyz/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "🥬最大资源",
       "url": "https://api.zuidapi.com/api.php/provide/vod",
       "isAdult": false
@@ -315,11 +320,6 @@
     {
       "name": "🍀┃天堂┃资源",
       "url": "https://api.dyttcj.com/api.php/provide/vod",
-      "isAdult": false
-    },
-    {
-      "name": "巨量资源",
-      "url": "https://api.juliang.live/api/provide/vod",
       "isAdult": false
     },
     {
