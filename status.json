@@ -1,6 +1,6 @@
 {
-  "lastSuccessfulSync": "2026-12-31T09:50:54+00:00",
-  "vod": 57,
+  "lastSuccessfulSync": "2027-01-01T10:11:31+00:00",
+  "vod": 67,
   "live": 10,
   "upstreams": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "id": "wdxwang",
-      "vod": 28,
+      "vod": 40,
       "live": 1
     }
   ],

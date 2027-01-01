@@ -258,6 +258,11 @@
       "isAdult": false
     },
     {
+      "name": "影视 | 非凡[直连]",
+      "url": "http://ffzy.tv/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
       "name": "️天堂┃采集",
       "url": "http://caiji.dyttzyapi.com/api.php/provide/vod/at/m3u8",
       "isAdult": false
@@ -270,6 +275,51 @@
     {
       "name": "🍀┃非凡┃资源",
       "url": "http://ffzy5.tv/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "速播┃资源",
+      "url": "https://subocj.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "暴风┃镜像",
+      "url": "https://bfzy2.tv/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "优质┃采集",
+      "url": "https://api.yyzy-tv.vip/inc/apijson.php",
+      "isAdult": false
+    },
+    {
+      "name": "虎牙┃资源",
+      "url": "https://huyazy.net/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "量子┃二号",
+      "url": "https://lzizy8.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "巨量┃资源",
+      "url": "http://caiji.jjzyapi.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "极速┃二号",
+      "url": "http://www.jisuziyuan.com/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "厂长┃二号",
+      "url": "https://api.changzhang.tv/api.php/provide/vod",
+      "isAdult": false
+    },
+    {
+      "name": "天堂┃弹幕",
+      "url": "http://dyttzy5.tv/api.php/provide/vod",
       "isAdult": false
     },
     {
